@@ -1,4 +1,4 @@
-p# Farm Todo - Arquitectura de Contenedores
+# Farm Todo - Arquitectura de Contenedores
 
 ## Objetivo Principal
 
