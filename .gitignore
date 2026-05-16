@@ -1,0 +1,26 @@
+# Node
+node_modules/
+
+# Python
+backend/venv/
+backend/src/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Entorno
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log
